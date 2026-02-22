@@ -1,0 +1,14 @@
+{
+  "Apache 2.4.49": {
+    "cve": "CVE-2021-41773",
+    "severity": "High"
+  },
+  "OpenSSH 7.2p2": {
+    "cve": "CVE-2016-0777",
+    "severity": "Medium"
+  },
+  "vsftpd 2.3.4": {
+    "cve": "CVE-2011-2523",
+    "severity": "Critical"
+  }
+}
