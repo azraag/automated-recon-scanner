@@ -1,5 +1,167 @@
 {
     "target": "192.160.133.130",
-    "scan_time": "2026-02-22T16:13:43.455049",
-    "services": []
+    "scan_time": "2026-02-24T14:14:24.489843",
+    "services": [
+        {
+            "port": "21",
+            "service": "ftp",
+            "version": "2.3.4",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "22",
+            "service": "ssh",
+            "version": "4.7p1 Debian 8ubuntu1",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "23",
+            "service": "telnet",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "25",
+            "service": "smtp",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "53",
+            "service": "domain",
+            "version": "9.4.2",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "80",
+            "service": "http",
+            "version": "2.2.8",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "111",
+            "service": "rpcbind",
+            "version": "2",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "139",
+            "service": "netbios-ssn",
+            "version": "3.X - 4.X",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "445",
+            "service": "netbios-ssn",
+            "version": "3.0.20-Debian",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "512",
+            "service": "exec",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "513",
+            "service": "login",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "514",
+            "service": "tcpwrapped",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "1099",
+            "service": "java-rmi",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "1524",
+            "service": "bindshell",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "2049",
+            "service": "nfs",
+            "version": "2-4",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "2121",
+            "service": "ftp",
+            "version": "1.3.1",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "3306",
+            "service": "mysql",
+            "version": "5.0.51a-3ubuntu5",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "5432",
+            "service": "postgresql",
+            "version": "8.3.0 - 8.3.7",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "5900",
+            "service": "vnc",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "6000",
+            "service": "X11",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "6667",
+            "service": "irc",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "8009",
+            "service": "ajp13",
+            "version": "",
+            "cve": null,
+            "severity": "Low"
+        },
+        {
+            "port": "8180",
+            "service": "http",
+            "version": "1.1",
+            "cve": null,
+            "severity": "Low"
+        }
+    ]
 }
